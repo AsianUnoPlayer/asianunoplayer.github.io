@@ -1,0 +1,172 @@
+
+/* GENERAL */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px 10px;
+    background-color: #171c3b;
+    background-image:
+    radial-gradient(#6565a0 1px, transparent 1px);
+    background-size: 30px 30px;
+    font-family: Verdana, Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.7;
+    color: #222;
+}
+
+a {
+    color: #0000bb;
+    text-decoration: underline;
+}
+
+a:hover {
+    color: #ff00aa;
+}
+
+/* WEBSITE */
+
+.site {
+    max-width: 850px;
+    margin: auto;
+}
+
+/* HEADER */
+
+header {
+    background: #182653;
+    color: white;
+    text-align: center;
+    padding: 22px 10px;
+    border: 3px ridge #aaa;
+}
+
+header h1 {
+    font-size: 30px;
+    margin: 0;
+    text-shadow: 2px 2px #7654a8;
+}
+
+header p {
+    color: #b5d4ff;
+    font-size: 10px;
+}
+
+header p2 {
+    color: #b5d4ff;
+    font-size: 15px;
+}
+
+/* NAVIGATION */
+
+nav {
+    background: #c5c3d8;
+    border: 3px ridge #eee;
+    padding: 10px;
+    text-align: center;
+    margin: 8px 0;
+}
+
+nav a {
+    display: inline-block;
+    margin: 3px 10px;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+/* CONTENT BOXES */
+
+.box {
+    background: #efeddd;
+    border: 3px ridge #ccc;
+    margin-bottom: 12px;
+}
+
+.box-title {
+    background: #182653;
+    color: white;
+    padding: 8px 12px;
+    font-weight: bold;
+}
+
+.box-content {
+    padding: 18px;
+}
+
+h2 {
+    color: #182653;
+    font-size: 19px;
+    margin-top: 0;
+}
+
+/* ABOUT */
+
+.about-layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+}
+
+.profile {
+    width: 125px;
+    height: 125px;
+    object-fit: cover;
+    border: 3px ridge #aaa;
+    background: white;
+    flex-shrink: 0;
+}
+
+hr {
+    border: none;
+    border-top: 1px dotted #999;
+    margin: 20px 0;
+}
+
+.center {
+    text-align: center;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    color: #ddd;
+    font-size: 10px;
+    padding: 18px;
+}
+
+/* MOBILE */
+
+@media(max-width: 550px) {
+    .about-layout {
+        flex-direction: column;
+    }
+
+    nav a {
+        margin: 4px 6px;
+    }
+
+    header h1 {
+        font-size: 16px;
+    }
+}
+
+.release-cover,
+.blog-art {
+    width: 180px;
+    height: 180px;
+    min-width: 180px;
+    max-width: 180px;
+    min-height: 180px;
+    max-height: 180px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    border: 3px ridge #aaa;
+    background: #ddd;
+    flex-shrink: 0;
+}

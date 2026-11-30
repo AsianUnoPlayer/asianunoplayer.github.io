@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AsianUnoPlayer - Photos</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        /* PHOTOS PAGE STYLING */
+
+        .photo-meta {
+            color: #666;
+            font-size: 12px;
+            margin-bottom: 14px;
+        }
+
+        .photo-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 14px;
+        }
+
+        .photo-card {
+            background: #e5e2ce;
+            border: 3px ridge #aaa;
+            padding: 8px;
+            text-align: center;
+        }
+
+        .photo-thumb {
+            width: 100%;
+            aspect-ratio: 4 / 3;
+            object-fit: cover;
+            object-position: center;
+            display: block;
+            border: 2px solid #999;
+            background: #ddd;
+            cursor: pointer;
+        }
+
+        .photo-thumb:hover {
+            border-color: #ff00aa;
+        }
+
+        .photo-caption {
+            margin-top: 7px;
+            font-size: 12px;
+            color: #333;
+            line-height: 1.4;
+        }
+
+        .photo-caption small {
+            display: block;
+            color: #777;
+            font-size: 10px;
+            margin-top: 2px;
+        }
+
+        /* LIGHTBOX OVERLAY */
+
+        .lightbox {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(15, 18, 40, 0.9);
+            z-index: 1000;
+            padding: 20px;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+        }
+
+        .lightbox.active {
+            display: flex;
+        }
+
+        .lightbox-box {
+            background: #efeddd;
+            border: 3px ridge #ccc;
+            max-width: 90vw;
+            max-height: 90vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .lightbox-bar {
+            background: #182653;
+            color: white;
+            padding: 6px 12px;
+            font-size: 13px;
+            font-weight: bold;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .lightbox-close {
+            color: #ff99dd;
+            cursor: pointer;
+            text-decoration: none;
+            font-size: 13px;
+        }
+
+        .lightbox-close:hover {
+            color: white;
+        }
+
+        .lightbox-content {
+            padding: 12px;
+            text-align: center;
+        }
+
+        .lightbox-content img {
+            max-width: 82vw;
+            max-height: 70vh;
+            width: auto;
+            height: auto;
+            border: 3px ridge #aaa;
+            display: block;
+            margin: 0 auto;
+        }
+
+        .lightbox-caption {
+            margin-top: 10px;
+            font-size: 14px;
+            color: #222;
+        }
+
+        /* MOBILE */
+
+        @media(max-width: 650px) {
+            .photo-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media(max-width: 420px) {
+            .photo-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="site">
+
+    <!-- HEADER -->
+
+    <header>
+        <h1>Website of AsianUnoPlayer</h1>
+        <p2>A website where I will just post random stuff on.</p2>
+    </header>
+
+
+    <!-- NAVIGATION -->
+
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="music.html">MUSIC</a>
+        <a href="photos.html">PHOTOS</a>
+        <a href="videos.html">VIDEOS</a>
+        <a href="projects.html">PROJECTS</a>
+        <a href="links.html">LINKS</a>
+    </nav>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main>
+
+        <!-- INTRODUCTION -->
+
+        <section class="box">
+
+            <div class="box-title">
+                PHOTO SECTION
+            </div>
+
+            <div class="box-content">
+
+                <p>
+                    Random pictures that I happened to take. Click any photo to view it full-size!
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- PHOTO SET 1 -->
+
+        <section class="box">
+
+            <div class="box-title">
+                Photos I took when I was in Connecticut
+            </div>
+
+            <div class="box-content">
+
+                <div class="photo-meta">
+                    Camera: Samsung S25+
+                </div>
+
+                <div class="photo-grid">
+
+                    <div class="photo-card">
+                        <img
+                            class="photo-thumb"
+                            src="images/photos/20261019_103306.jpg"
+                            alt="Fairfield University Deer"
+                            data-caption="a picture I took of this cool deer statue"
+                            data-details="Fairfield University Deer Statue">
+                        <div class="photo-caption">
+                            Fairfield University Deer Statue
+                            <small>Oct 2026</small>
+                        </div>
+                    </div>
+
+                    <div class="photo-card">
+                        <img
+                            class="photo-thumb"
+                            src="images/photos/20261019_105915.jpg"
+                            alt="Fairfield Building 01"
+                            data-caption="Another cool picture I took of the building"
+                            data-details="Fairfield College Preparatory School Building">
+                        <div class="photo-caption">
+                            Fairfield College Preparatory School Building
+                            <small>Oct 2026</small>
+                        </div>
+                    </div>
+
+                    <div class="photo-card">
+                        <img
+                            class="photo-thumb"
+                            src="images/photos/20261019_132146.jpg"
+                            alt="Rain reflections on asphalt"
+                            data-caption="I honestly forgot where this was. I think it was 
+                            Canisius Hall entrance?"
+                            data-details="Fairfield University Arch Pathway">
+                        <div class="photo-caption">
+                            Fairfield University Arch Pathway
+                            <small>Oct 2026</small>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PHOTO SET 2 -->
+
+        <section class="box">
+
+            <div class="box-title">
+                Photos I randomly took #01
+            </div>
+
+            <div class="box-content">
+
+                <div class="photo-meta">
+                    Camera: Samsung S25+
+                </div>
+
+                <div class="photo-grid">
+
+                    <div class="photo-card">
+                        <img
+                            class="photo-thumb"
+                            src="images/photos/random03.jpg"
+                            alt="Diwali JC"
+                            data-caption="They blocked off the entire street to host a live band. Was taken 
+                            in the middle of their preperation. Never stuck around to see the band though"
+                            data-details="Diwali celebration in Jersey City">
+                        <div class="photo-caption">
+                            Diwali celebration in Jersey City
+                            <small>Oct 2026</small>
+                        </div>
+                    </div>
+
+                    <div class="photo-card">
+                        <img
+                            class="photo-thumb"
+                            src="images/photos/random02.jpg"
+                            alt="Sunset through power lines"
+                            data-caption="A cool picture of the sunset I took at some rooftop"
+                            data-details="Jersey Sunset">
+                        <div class="photo-caption">
+                            Jersey Sunset
+                            <small>Sept 2026</small>
+                        </div>
+                    </div>
+
+                    <div class="photo-card">
+                        <img
+                            class="photo-thumb"
+                            src="images/photos/random01.jpg"
+                            alt="Figure shelf close-up"
+                            data-caption="A sticker that was ontop of those delivery robots"
+                            data-details="Yippee!">
+                        <div class="photo-caption">
+                            Yippee!
+                            <small>Aug 2025</small>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTNOTE -->
+
+        <section class="box">
+
+            <div class="box-content">
+
+                <p>
+                    <a href="index.html">
+                        ← Back to homepage
+                    </a>
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>Made with the power of cute anime girls</p>
+
+    </footer>
+
+</div>
+
+
+<!-- LIGHTBOX MODAL -->
+
+<div class="lightbox" id="lightbox">
+    <div class="lightbox-box">
+        <div class="lightbox-bar">
+            <span id="lightbox-title">PHOTO VIEWER</span>
+            <a href="#" class="lightbox-close" id="lightbox-close">[ X CLOSE ]</a>
+        </div>
+        <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="">
+            <div class="lightbox-caption" id="lightbox-caption"></div>
+        </div>
+    </div>
+</div>
+
+<script>
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxTitle = document.getElementById('lightbox-title');
+    const lightboxCaption = document.getElementById('lightbox-caption');
+    const closeBtn = document.getElementById('lightbox-close');
+
+    document.querySelectorAll('.photo-thumb').forEach(img => {
+        img.addEventListener('click', () => {
+            lightboxImg.src = img.src;
+            lightboxImg.alt = img.alt;
+            lightboxTitle.textContent = img.dataset.details || 'PHOTO VIEWER';
+            lightboxCaption.textContent = img.dataset.caption || img.alt;
+            lightbox.classList.add('active');
+        });
+    });
+
+    closeBtn.addEventListener('click', (e) => {
+        e.preventDefault();
+        lightbox.classList.remove('active');
+    });
+
+    lightbox.addEventListener('click', (e) => {
+        if (e.target === lightbox) {
+            lightbox.classList.remove('active');
+        }
+    });
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+            lightbox.classList.remove('active');
+        }
+    });
+</script>
+
+</body>
+</html>

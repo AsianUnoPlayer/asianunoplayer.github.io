@@ -1,0 +1,393 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AsianUnoPlayer - Music</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        /* MUSIC PAGE STYLING */
+
+        .music-intro {
+            margin-bottom: 20px;
+        }
+
+        .release {
+            display: flex;
+            gap: 18px;
+            padding: 15px 0;
+            border-bottom: 1px dotted #999;
+        }
+
+        .release-info {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .release-info h3 {
+            color: #182653;
+            margin: 0 0 3px;
+            font-size: 15px;
+        }
+
+        .release-meta {
+            color: #777;
+            font-size: 10px;
+            margin-bottom: 10px;
+        }
+
+        .track {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            padding: 10px 0;
+            border-bottom: 1px dotted #aaa;
+        }
+
+        .track-name {
+            flex: 1;
+        }
+
+        .track-name small {
+            display: block;
+            color: #777;
+        }
+
+        .track audio {
+            width: 180px;
+            height: 32px;
+        }
+
+        .download {
+            display: inline-block;
+            margin-top: 8px;
+            font-size: 11px;
+        }
+
+        @media(max-width: 550px) {
+            .release {
+                flex-direction: column;
+            }
+
+            .track {
+                align-items: flex-start;
+                flex-direction: column;
+            }
+
+            .track audio {
+                width: 100%;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="site">
+
+    <!-- HEADER -->
+
+    <header>
+        <h1>Website of AsianUnoPlayer</h1>
+        <p2>A website where I will just post random stuff on.</p2>
+    </header>
+
+
+    <!-- NAVIGATION -->
+
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="music.html">MUSIC</a>
+        <a href="photos.html">PHOTOS</a>
+        <a href="videos.html">VIDEOS</a>
+        <a href="projects.html">PROJECTS</a>
+        <a href="links.html">LINKS</a>
+    </nav>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main>
+
+        <!-- INTRODUCTION -->
+
+        <section class="box">
+
+            <div class="box-title">
+                MUSIC SECTION
+            </div>
+
+            <div class="box-content music-intro">
+
+                <!-- <h2>Welcome to my music page!</h2> -->
+
+                <p>
+                    My goal is to start actually completing songs and not leave them
+                    half-finished. Hopefully this serves as a way to lock in. I'll also
+                    occasionally write about the random music I've listened to.
+                </p>
+
+            </div>
+
+        </section>
+
+
+                <!-- DEMOS -->
+
+        <section class="box" id="album02">
+
+            <div class="box-title">
+                HALF-BAKED PURGATORY
+            </div>
+
+            <div class="box-content">
+
+                <p>
+                    A place for unfinished songs,
+                    random ideas, and things that
+                    might never get completed. I love creating 
+                    music but I'm just really really bad at finishing it. Hopefully
+                    that changes but I doubt it 😔
+                </p>
+
+                <br>
+
+                <div class="track">
+
+                    <div class="track-name">
+                        <b>Placeholder 001</b>
+                        <small>Will never be finished · 2026</small>
+                    </div>
+
+                    <audio controls preload="none">
+                        <source src="music/demo001.mp3" type="audio/mpeg">
+                    </audio>
+
+                </div>
+
+                <div class="track">
+
+                    <div class="track-name">
+                        <b>Placeholder 002</b>
+                        <small>Work in progress · 2026</small>
+                    </div>
+
+                    <audio controls preload="none">
+                        <source src="music/demo002.mp3" type="audio/mpeg">
+                    </audio>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ALBUMS/Soundcloud Link -->
+
+        <section class="box">
+
+            <div class="box-title">
+                MY RELEASES
+            </div>
+
+            <div class="box-content">
+
+                <!-- ALBUM 1 -->
+
+                <div class="release">
+
+                    <img
+                        class="release-cover"
+                        src="images/album01.jpg"
+                        alt="Album artwork">
+
+                    <div class="release-info">
+
+                        <h3>Sugoi Oki Album </h3>
+
+                        <div class="release-meta">
+                            EP · 2026 · 6-7 TRACKS
+                        </div>
+
+                        <p>
+                            A placeholder section until I lock in
+                        </p>
+
+                        <a href="#album01">
+                            [ LISTEN TO ALBUM ]
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ALBUM 2 -->
+
+                <div class="release">
+
+                    <img
+                        class="release-cover"
+                        src="images/album02.jpg"
+                        alt="Album artwork">
+
+                    <div class="release-info">
+
+                        <h3>Ahhhhhhhhhhhhhhhh</h3>
+
+                        <div class="release-meta">
+                            DEMO COLLECTION · 2026 · 0 TRACKS
+                        </div>
+
+                        <p>
+                            Another placeholder section to make this
+                            section look nice
+                        </p>
+
+                        <a href="#album02">
+                            [ LISTEN TO DEMOS ]
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Change to music blog probably -->
+
+        <section class="box" id="music-blog">
+
+            <div class="box-title">
+                ♫ RANDOM MUSIC BLOG ♫
+            </div>
+
+            <div class="box-content">
+
+                <p class="blog-intro">
+                    Random music that I've really like lately and wanted to share my thoughts.
+                </p>
+
+                <!-- BLOG FORMAT 2 (Example without cover art, text-only post) -->
+
+                <article class="blog-post">
+
+                    <div class="blog-header">
+                        <h3>Entry #02: 浮遊感UFO (Fuyuukan UFO) - Tsukino Mito</h3>
+                    </div>
+
+                    <div class="blog-body">
+
+                        <img
+                            class="blog-art"
+                            src="images/music/fuyuukan_ufo.jpeg"
+                            alt="Album cover">
+
+                        <div class="blog-meta">
+                            Tsuki no Usagi wa Virtual no Yume o Miru - 2021
+                        </div>
+
+                        <div class="blog-text">
+                            <p>
+                                I remember listening to this album when it first released. This was one of the few
+                                songs on it that really stuck out to me. Then I completely forgot about it until Weksi
+                                posted his shoegazer playlist. 
+                            <div class="blog-links">
+                                <a href="https://youtu.be/ruv7cG9zIeA?si=AZf1v3slBUeX48g3" target="_blank" rel="noopener noreferrer">[ YouTube Link ]</a>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <!-- BLOG FORMAT 1 (Example with cover art + external links) -->
+
+                <article class="blog-post">
+
+                    <div class="blog-header">
+                        <h3>Entry #01: デビュタントボール (Debutante Ball) - Suisei Hoshimachi </h3>
+                    </div>
+
+                    <div class="blog-body">
+
+                        <img
+                            class="blog-art"
+                            src="images/music/shinsei_mokuroku.png"
+                            alt="Album cover">
+
+                        <div class="blog-meta">
+                            Shinsei Mokuroku - 2023
+                        </div>
+
+                        <div class="blog-text">
+                            <p>
+                                Starting off this blog post with a banger from my goat sui-chan!!! Shinsei Mokuroku was pretty good album.
+                                So good in fact that I have both the CD and vinyl release of it. 
+                            <div class="blog-links">
+                                <a href="https://youtu.be/Fg5-55vZwp0" target="_blank" rel="noopener noreferrer">[ YouTube Link ]</a>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <p class="center">
+                    <a href="music-archive.html">[ VIEW ALL OLDER POSTS IN ARCHIVE ]</a>
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTNOTE -->
+
+        <section class="box">
+
+            <div class="box-content">
+
+                <p>
+                    I will lock in and start finishing songs. I will lock in 
+                    and start finishing songs. I will lock in and start finishing songs.
+                    I will lock in and start finishing songs.
+                </p>
+
+                <p>
+                    <a href="index.html">
+                        ← Back to homepage
+                    </a>
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>Made with the power of cute anime girls</p>
+
+    </footer>
+
+</div>
+
+</body>
+</html>

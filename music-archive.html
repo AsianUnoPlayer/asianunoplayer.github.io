@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AsianUnoPlayer - Music Blog Archive</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .blog-post {
+            padding: 18px 0;
+            border-bottom: 1px dotted #999;
+        }
+
+        .blog-post:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .blog-header {
+            margin-bottom: 10px;
+        }
+
+        .blog-header h3 {
+            color: #182653;
+            margin: 0 0 4px;
+            font-size: 17px;
+        }
+
+        .blog-meta {
+            color: #666;
+            font-size: 12px;
+        }
+
+        .blog-body {
+            display: flex;
+            gap: 16px;
+            align-items: flex-start;
+        }
+
+        .blog-text {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .blog-text p {
+            margin-top: 0;
+            margin-bottom: 10px;
+            font-size: 15px;
+        }
+
+        .blog-links {
+            font-size: 13px;
+        }
+
+        .blog-links a {
+            margin-right: 12px;
+        }
+
+        .jump-links {
+            font-size: 13px;
+            margin-bottom: 10px;
+        }
+
+        .jump-links a {
+            margin-right: 10px;
+        }
+
+        @media(max-width: 550px) {
+            .blog-body {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="site">
+
+    <header>
+        <h1>Website of AsianUnoPlayer</h1>
+        <p2>A website where I will just post random stuff on.</p2>
+    </header>
+
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="music.html">MUSIC</a>
+        <a href="photos.html">PHOTOS</a>
+        <a href="videos.html">VIDEOS</a>
+        <a href="projects.html">PROJECTS</a>
+        <a href="links.html">LINKS</a>
+    </nav>
+
+    <main>
+
+        <!-- ARCHIVE INTRO & JUMP MENU -->
+        <section class="box">
+            <div class="box-title">
+                ♫ RANDOM MUSIC BLOG ARCHIVE ♫
+            </div>
+            <div class="box-content">
+                <p>
+                    Every past music blog entry for those really interested in it.
+                </p>
+                <div class="jump-links">
+                    <b>Jump to:</b>
+                    <a href="#2026">[ 2026 ]</a>
+                    <!-- Add #2027 here next year -->
+                </div>
+                <p>
+                    <a href="music.html">← Back to Music Page</a>
+                </p>
+            </div>
+        </section>
+
+        <!-- 2026 ARCHIVE BOX -->
+        <section class="box" id="2026">
+            <div class="box-title">
+                2026 ENTRIES
+            </div>
+            <div class="box-content">
+                <article class="blog-post">
+                    <div class="blog-header">
+                        <h3>Entry #02: 浮遊感UFO (Fuyuukan UFO) - Tsukino Mito</h3>
+                    </div>
+
+                    <div class="blog-body">
+                        <img
+                            class="blog-art"
+                            src="music/images/fuyuukan_ufo.jpeg"
+                            alt="Album cover">
+
+                        <div class="blog-meta">
+                            Tsuki no Usagi wa Virtual no Yume o Miru - 2021
+                        </div>
+
+                        <div class="blog-text">
+                            <p>
+                                I remember listening to this album when it first released. This was one of the few
+                                songs on it that really stuck out to me 
+                            <div class="blog-links">
+                                <a href="https://youtu.be/ruv7cG9zIeA?si=AZf1v3slBUeX48g3" target="_blank" rel="noopener noreferrer">[ YouTube Link ]</a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-post">
+                    <div class="blog-header">
+                        <h3>Entry #01: デビュタントボール (Debutante Ball) - Suisei Hoshimachi </h3>
+                    </div>
+                    <div class="blog-body">
+                        <img
+                            class="blog-art"
+                            src="music/images/shinsei_mokuroku.png"
+                            alt="Album cover">
+
+                        <div class="blog-meta">
+                            Shinsei Mokuroku - 2023
+                        </div>
+
+                        <div class="blog-text">
+                            <p>
+                                Starting off this blog post with a banger from my goat sui-chan!!! Shinsei Mokuroku was pretty good album.
+                                So good in fact that I have both the CD and vinyl release of it. 
+                            <div class="blog-links">
+                                <a href="https://youtu.be/Fg5-55vZwp0" target="_blank" rel="noopener noreferrer">[ YouTube Link ]</a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Made with the power of cute anime girls</p>
+    </footer>
+
+</div>
+
+</body>
+</html>
