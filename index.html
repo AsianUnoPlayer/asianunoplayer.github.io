@@ -45,15 +45,15 @@
 
                     <div>
                         <p>
-                        Welcome to my website! I really need to lock in so this website
-                        serves as a way to push myself to start creating stuff. Will I abandon 
-                        this after a couple of days and go back to the status quo of doomscrolling? 
-                        Probably lmao!
+                        Welcome to my website! I enjoy creating music, taking pictures, 
+                        and just doing cool stuff in general.
                         </p>
 
                         <p>
-                        I enjoy creating music, taking pictures, and really just doing cool
-                        stuff in general. 
+                        I really need to lock in so this website
+                        serves as a way to push myself to start creating stuff. Will I abandon 
+                        this after a couple of days and go back to the status quo of doomscrolling? 
+                        Probably lmao!
                         </p>
 
                         <p>
@@ -69,6 +69,34 @@
                     ★ God I love cute anime girls! ★
                 </p>
 
+            </div>
+        </section>
+
+        <section class="box">
+            <div class="box-title">LOCK IN REMINDER</div>
+
+            <div class="box-content">
+                <p>
+                    Tell me to stop doomscrolling and actually create something.
+                </p>
+
+                <form class="lockin-form" action="https://api.web3forms.com/submit" method="POST">
+                    <input type="hidden" name="access_key" value="9a6541ea-7636-49ad-8e79-f32f161283d9">
+                    <input type="hidden" name="subject" value="LOCK IN REMINDER">
+                    <input type="hidden" name="from_name" value="AsianUnoPlayer Site">
+                    <input type="hidden" name="redirect" value="thanks.html">
+                <!--    <input type="hidden" name="redirect" value="https://YOUR-USERNAME.github.io/custom_website/thanks.html"> -->
+                    
+                    <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+
+                    <label for="sender">Name (optional)</label>
+                    <input id="sender" name="sender" type="text" maxlength="40" placeholder="Chihaya Kisaragi">
+
+                    <label for="reminder">Message</label>
+                    <textarea id="reminder" name="reminder" rows="3" maxlength="280" required placeholder="あんたバカァ？"></textarea>
+
+                    <button type="submit">[ TELL ME TO LOCK IN ]</button>
+                </form>
             </div>
         </section>
 

@@ -129,6 +129,47 @@ hr {
     text-align: center;
 }
 
+/* LOCK-IN FORM */
+
+.lockin-form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.lockin-form label {
+    font-size: 13px;
+    font-weight: bold;
+    color: #182653;
+}
+
+.lockin-form input,
+.lockin-form textarea {
+    font-family: inherit;
+    font-size: 15px;
+    padding: 6px 8px;
+    background: #fffdf5;
+    border: 2px inset #aaa;
+    color: #222;
+}
+
+.lockin-form button {
+    align-self: flex-start;
+    margin-top: 4px;
+    padding: 6px 12px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: bold;
+    background: #c5c3d8;
+    color: #182653;
+    border: 3px outset #eee;
+    cursor: pointer;
+}
+
+.lockin-form button:active {
+    border-style: inset;
+}
+
 /* FOOTER */
 
 footer {

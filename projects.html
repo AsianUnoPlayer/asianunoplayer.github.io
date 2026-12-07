@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AsianUnoPlayer - Projects</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        /* PROJECTS PAGE STYLING */
+
+        .project-entry {
+            padding: 18px 0;
+            border-bottom: 1px dotted #999;
+        }
+
+        .project-entry:first-of-type {
+            padding-top: 4px;
+        }
+
+        .project-entry:last-of-type {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .project-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .project-top h3 {
+            color: #182653;
+            margin: 0 0 4px;
+            font-size: 17px;
+        }
+
+        .project-status {
+            font-size: 11px;
+            font-weight: bold;
+            padding: 2px 7px;
+            border: 2px ridge #aaa;
+            background: #e5e2ce;
+            color: #182653;
+            white-space: nowrap;
+        }
+
+        .status-active {
+            background: #d7ead7;
+            color: #184d18;
+        }
+
+        .status-wip {
+            background: #f2e4c4;
+            color: #6b4700;
+        }
+
+        .status-paused {
+            background: #e2e0d5;
+            color: #4a483f;
+        }
+
+        .status-completed {
+            background: #e8dbf0;
+            color: #471d66;
+        }
+
+        .project-meta {
+            color: #666;
+            font-size: 12px;
+            margin-bottom: 10px;
+        }
+
+        .project-body {
+            display: flex;
+            gap: 16px;
+            align-items: flex-start;
+        }
+
+        .project-thumb {
+            width: 180px;
+            height: 120px;
+            min-width: 180px;
+            max-width: 180px;
+            object-fit: cover;
+            object-position: center;
+            display: block;
+            border: 3px ridge #aaa;
+            background: #ddd;
+            flex-shrink: 0;
+        }
+
+        .project-text {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .project-text p {
+            margin-top: 0;
+            margin-bottom: 10px;
+            font-size: 15px;
+        }
+
+        .project-links {
+            font-size: 13px;
+        }
+
+        .project-links a {
+            margin-right: 12px;
+        }
+
+        .graveyard-list {
+            margin: 0;
+            padding-left: 20px;
+            font-size: 15px;
+        }
+
+        .graveyard-list li {
+            margin-bottom: 8px;
+        }
+
+        .graveyard-list li:last-child {
+            margin-bottom: 0;
+        }
+
+        @media(max-width: 550px) {
+            .project-body {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="site">
+
+    <!-- HEADER -->
+
+    <header>
+        <h1>Website of AsianUnoPlayer</h1>
+        <p2>A website where I will just post random stuff on.</p2>
+    </header>
+
+
+    <!-- NAVIGATION -->
+
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="music.html">MUSIC</a>
+        <a href="photos.html">PHOTOS</a>
+        <a href="videos.html">VIDEOS</a>
+        <a href="projects.html">PROJECTS</a>
+        <a href="links.html">LINKS</a>
+    </nav>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main>
+
+        <!-- INTRODUCTION -->
+
+        <section class="box">
+
+            <div class="box-title">
+                PROJECTS
+            </div>
+
+            <div class="box-content">
+
+                <p>
+                    The place where my code, ideas, and projects should reside in.
+                    Currently just filler to make the site look cool for now. Pretty much just LARPing for now
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- MAIN PROJECTS -->
+
+        <section class="box">
+
+            <div class="box-title">
+                CURRENT IDEAS
+            </div>
+
+            <div class="box-content">
+
+                <article class="project-entry">
+                    <div class="project-top">
+                        <h3>This Website</h3>
+                        <span class="project-status status-active">ACTIVE</span>
+                    </div>
+                    <div class="project-meta">
+                        HTML · CSS · GitHub Pages
+                    </div>
+                    <div class="project-body">
+                        <img class="project-thumb" src="images/projects/asianuno_website.png" alt="Screenshot of personal site">
+                        <div class="project-text">
+                            <p>
+                                This one isn't a larp! Seeing this with your own eyes must be cool.
+                            </p>
+                            <div class="project-links">
+                                <a href="https://github.com/YOUR-USERNAME/custom_website" target="_blank" rel="noopener noreferrer">[ REPO ]</a>
+                                <a href="index.html">[ LIVE ]</a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-entry">
+                    <div class="project-top">
+                        <h3>Automotive Cameras on Linux via FPD-Link 3</h3>
+                        <span class="project-status status-wip">WORK IN PROGRESS</span>
+                    </div>
+                    <div class="project-meta">
+                        Linux · Raspberry Pi 5 · Hardware
+                    </div>
+                    <div class="project-body">
+                        <img class="project-thumb" src="images/projects/automotive_cam.png" alt="something cool here">
+                        <div class="project-text">
+                            <p>
+                                Getting spare automotive camera modules to output clean frames without buying a full dev kit. 
+                                This one I actually want to achieve. I just gotta stop procrastinating
+                            </p>
+                            <div class="project-links">
+                                <a href="videos.html">[ TEST CLIP ]</a>
+                                <a href="https://github.com/YOUR-USERNAME/cam-notes" target="_blank" rel="noopener noreferrer">[ NOTES ]</a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-entry">
+                    <div class="project-top">
+                        <h3>Batch Image Stripper</h3>
+                        <span class="project-status status-completed">COMPLETED</span>
+                    </div>
+                    <div class="project-meta">
+                        Python
+                    </div>
+                    <div class="project-body">
+                        <div class="project-text">
+                            <p>
+                                Python script that strips metadata and resizes camera dumps before they hit 
+                                <code>images/photos/</code>. I love strippers!
+                            </p>
+                            <div class="project-links">
+                                <a href="https://gist.github.com/AsianUnoPlayer/3ceb1405d9833769e21ef87410531829" target="_blank" rel="noopener noreferrer">[ REPO ]</a>
+                            </div>
+                            
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- GRAVEYARD -->
+
+        <section class="box">
+
+            <div class="box-title">
+                GRAVEYARD OF IDEAS / BACKBURNER
+            </div>
+
+            <div class="box-content">
+
+                <ul class="graveyard-list">
+                    <li><b>Advent of Code 2023</b> — my procrastination will never let me finish this.</li>
+                    <li><b>Advent of Code 2025</b> — see above.</li>
+                    <li><b>Advent of Code 2026</b> — see above.</li>
+                </ul>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTNOTE -->
+
+        <section class="box">
+
+            <div class="box-content">
+
+                <p>
+                    <a href="index.html">
+                        ← Back to homepage
+                    </a>
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>Made with the power of cute anime girls</p>
+
+    </footer>
+
+</div>
+
+</body>
+</html>

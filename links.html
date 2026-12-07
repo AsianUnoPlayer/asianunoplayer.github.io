@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AsianUnoPlayer - Links</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        /* LINKS PAGE STYLING */
+
+        .link-list {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .link-item {
+            padding: 12px 0;
+            border-bottom: 1px dotted #999;
+        }
+
+        .link-item:first-child {
+            padding-top: 2px;
+        }
+
+        .link-item:last-child {
+            border-bottom: none;
+            padding-bottom: 2px;
+        }
+
+        .link-title {
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        .link-url {
+            display: block;
+            font-size: 12px;
+            color: #666;
+            margin-top: 2px;
+            word-break: break-word;
+        }
+
+        .link-desc {
+            margin: 5px 0 0;
+            font-size: 14px;
+            color: #333;
+            line-height: 1.5;
+        }
+
+        .links-layout {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+        }
+
+        .links-art {
+            width: 260px;
+            max-width: 100%;
+            height: auto;
+            border: 3px ridge #aaa;
+            background: #fffdf5;
+            flex-shrink: 0;
+            display: block;
+        }
+
+        @media(max-width: 550px) {
+            .links-layout {
+                flex-direction: column;
+            }
+
+            .links-art {
+                width: 240px;
+                margin: 0 auto;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="site">
+
+    <!-- HEADER -->
+
+    <header>
+        <h1>Website of AsianUnoPlayer</h1>
+        <p2>A website where I will just post random stuff on.</p2>
+    </header>
+
+
+    <!-- NAVIGATION -->
+
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="music.html">MUSIC</a>
+        <a href="photos.html">PHOTOS</a>
+        <a href="videos.html">VIDEOS</a>
+        <a href="projects.html">PROJECTS</a>
+        <a href="links.html">LINKS</a>
+    </nav>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main>
+
+        <!-- INTRODUCTION -->
+
+        <section class="box">
+
+            <div class="box-title">
+                LINKS &amp; BOOKMARKS
+            </div>
+
+            <div class="box-content">
+
+                <p>
+                    Other places on the internet where I exist. 
+
+            </div>
+
+        </section>
+
+
+        <!-- MY OTHER OUTPOSTS -->
+
+        <section class="box">
+
+            <div class="box-title">
+                ELSEWHERE ON THE WEB
+            </div>
+
+            <div class="box-content">
+
+                <ul class="link-list">
+
+                    <li class="link-item">
+                        <a class="link-title" href="https://github.com/AsianUnoPlayer" target="_blank" rel="noopener noreferrer">GitHub</a>
+                        <span class="link-url">github.com/AsianUnoPlayer</span>
+                        <p class="link-desc">
+                            Repositories for other projects I have. Including the source for this site.
+                        </p>
+                    </li>
+
+                    <li class="link-item">
+                        <a class="link-title" href="https://soundcloud.com/user-271428098" target="_blank" rel="noopener noreferrer">SoundCloud</a>
+                        <span class="link-url">soundcloud.com/user-271428098</span>
+                        <p class="link-desc">
+                            Cool beats that actually got published!
+                        </p>
+                    </li>
+
+                    <li class="link-item">
+                        <a class="link-title" href="https://www.youtube.com/@asianuno9216" target="_blank" rel="noopener noreferrer">YouTube</a>
+                        <span class="link-url">youtube.com/@asianuno9216</span>
+                        <p class="link-desc">
+                            I don't think I'm ever going to use this but you can subscribe to me I guess.
+                        </p>
+                    </li>
+
+                </ul>
+
+                <img
+                        class="links-art"
+                        src="images/cute_anime_girl.jpg"
+                        alt="Anime girl illustration">
+
+            </div>
+
+        </section>
+
+        <!-- FOOTNOTE -->
+
+        <section class="box">
+
+            <div class="box-content">
+
+                <p>
+                    <a href="index.html">
+                        ← Back to homepage
+                    </a>
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>Made with the power of cute anime girls</p>
+
+    </footer>
+
+</div>
+
+</body>
+</html>

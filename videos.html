@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AsianUnoPlayer - Videos</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        /* VIDEOS PAGE STYLING */
+
+        .video-entry {
+            padding: 18px 0;
+            border-bottom: 1px dotted #999;
+        }
+
+        .video-entry:first-of-type {
+            padding-top: 4px;
+        }
+
+        .video-entry:last-of-type {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .video-entry h3 {
+            color: #182653;
+            margin: 0 0 4px;
+            font-size: 17px;
+        }
+
+        .video-meta {
+            color: #666;
+            font-size: 12px;
+            margin-bottom: 10px;
+        }
+
+        .video-frame {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            background: #111;
+            border: 3px ridge #aaa;
+            overflow: hidden;
+        }
+
+        .video-frame video,
+        .video-frame iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+            display: block;
+        }
+
+        .video-notes {
+            margin: 10px 0 6px;
+            font-size: 15px;
+        }
+
+        .video-links {
+            font-size: 13px;
+        }
+
+        .video-links a {
+            margin-right: 12px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="site">
+
+    <!-- HEADER -->
+
+    <header>
+        <h1>Website of AsianUnoPlayer</h1>
+        <p2>A website where I will just post random stuff on.</p2>
+    </header>
+
+
+    <!-- NAVIGATION -->
+
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="music.html">MUSIC</a>
+        <a href="photos.html">PHOTOS</a>
+        <a href="videos.html">VIDEOS</a>
+        <a href="projects.html">PROJECTS</a>
+        <a href="links.html">LINKS</a>
+    </nav>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main>
+
+        <!-- INTRODUCTION -->
+
+        <section class="box">
+
+            <div class="box-title">
+                VIDEOS
+            </div>
+
+            <div class="box-content">
+
+                <p>
+                    Short clips, project test, screen recordings, and random edits. Whatever
+                    pops up in my mind
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- VIDEO LOG -->
+
+        <section class="box">
+
+            <div class="box-title">
+                RECENT VIDEOS
+            </div>
+
+            <div class="box-content">
+            
+            <!--
+                DIRECT MP4 (external host) 
+
+                <article class="video-entry">
+
+                    <h3>Placeholder for MP4</h3>
+
+                    <div class="video-meta">
+                        Dec 2026 · 00:69
+                    </div>
+
+                    <div class="video-frame">
+                        <video controls preload="metadata" poster="images/videos/cam-test-poster.jpg">
+                            <source src="https://media.example.com/videos/cam-test.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+
+                    <p class="video-notes">
+                        Placeholder for mp4 format
+                    </p>
+
+                    <div class="video-links">
+                        <a href="https://media.example.com/videos/cam-test.mp4">[ DIRECT MP4 ]</a>
+                    </div>
+
+                </article>
+            -->
+
+                <!-- YOUTUBE EMBED -->
+
+                <article class="video-entry">
+
+                    <h3>Speedrun Footage</h3>
+
+                    <div class="video-meta">
+                        Nov 2023 · 02:28
+                    </div>
+
+                    <div class="video-frame">
+                        <iframe
+                            src="https://www.youtube-nocookie.com/embed/45UOqLHbx8E"
+                            title="Speedrun Footage"
+                            loading="lazy"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+
+                    <p class="video-notes">
+                        Some speedrun footage I did of a friend's unity game
+                    </p>
+
+                    <div class="video-links">
+                        <a href="https://www.youtube.com/watch?v=45UOqLHbx8E" target="_blank" rel="noopener noreferrer">[ WATCH ON YOUTUBE ]</a>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTNOTE -->
+
+        <section class="box">
+
+            <div class="box-content">
+
+                <p>
+                    <a href="index.html">
+                        ← Back to homepage
+                    </a>
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>Made with the power of cute anime girls</p>
+
+    </footer>
+
+</div>
+
+</body>
+</html>
